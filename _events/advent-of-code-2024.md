@@ -10,6 +10,7 @@ location:
 
 tags:
   - Advent of Code
+  - DVET
   - Non-SKIP
 
 ---
