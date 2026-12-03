@@ -2,7 +2,7 @@
 title: Gingerbread House Building Contest 2026
 start_date: 2026-12-11 17:00:00
 end_date: 2026-12-11 20:00:00
-event_link: 
+event_link: https://orbi.io/l/VL6yh5VBoIiEERWk
 
 location:
   name: Lounge 3rd Floor, Hus Jupiter, Campus Lindholmen
